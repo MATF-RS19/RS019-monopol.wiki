@@ -1,6 +1,8 @@
 **Done:** 
- * Implemented Game class 
+ * Implemented `Game` class 
 
 **To do:**
  * Create GUI
- * Expand Game class with necessary functions
+ * Implement player movement
+ * Implement bank methods 
+ * Implement `AuctionHouse` class 
