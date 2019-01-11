@@ -10,9 +10,9 @@
 * Added message when player lands on owned property    
 ![](https://github.com/MATF-RS19/RS019-monopol/blob/master/screenshots/rs_ss_7.png)
 * Added information about selected board space (Upgrade button needs more work)   
-https://github.com/MATF-RS19/RS019-monopol/blob/master/screenshots/rs_ss_8.png
-*Improved game mechanism
-*Basic implementation of actions for action spaces
+![](https://github.com/MATF-RS19/RS019-monopol/blob/master/screenshots/rs_ss_8.png)    
+* Improved game mechanism  
+* Basic implementation of actions for action spaces  
 
 **To do:**
 * Upgrade format for player and card informations
