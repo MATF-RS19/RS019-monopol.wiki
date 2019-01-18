@@ -10,3 +10,4 @@
 * Find a way to prevent user from altering saved game files  
 * Implement simple AI  
 * Implement delegate for showing houses and player positions on board
+* Add XML files for testing different scenarios
