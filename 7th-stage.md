@@ -3,7 +3,7 @@
 ![](https://github.com/MATF-RS19/RS019-monopol/blob/master/screenshots/rs_ss_12.png)    
 ![](https://github.com/MATF-RS19/RS019-monopol/blob/master/screenshots/rs_ss_13.png)     
 ![](https://github.com/MATF-RS19/RS019-monopol/blob/master/screenshots/rs_ss_14.png)     
-![](https://github.com/MATF-RS19/RS019-monopol/blob/master/screenshots/rs_ss_15.png)     
+![](https://github.com/MATF-RS19/RS019-monopol/blob/master/screenshots/ss_rs_15.png)     
 
 **To do:**  
 * Expand load/save menu with save functionality  
